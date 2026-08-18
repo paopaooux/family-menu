@@ -1,0 +1,9 @@
+.intro { margin: 54rpx 8rpx 44rpx; }
+.title { font-size: 48rpx; font-weight: 700; margin-bottom: 12rpx; }
+.form-card { padding: 42rpx 34rpx; }
+.avatar-field { display: flex; flex-direction: column; align-items: center; gap: 16rpx; margin-bottom: 42rpx; }
+.avatar-button { padding: 0; width: 160rpx; height: 160rpx; border-radius: 50%; overflow: hidden; background: #f3ece3; }
+.avatar-button::after { border: 0; }
+.avatar { width: 100%; height: 100%; }
+.placeholder { display: flex; align-items: center; justify-content: center; color: #9b8d81; font-size: 24rpx; }
+.save { margin-top: 44rpx; }

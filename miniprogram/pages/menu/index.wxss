@@ -1,0 +1,20 @@
+.header { display: flex; align-items: center; justify-content: space-between; margin: 20rpx 4rpx 26rpx; }
+.eyebrow { color: var(--primary-dark); font-size: 25rpx; margin-bottom: 8rpx; }
+.title { font-size: 44rpx; font-weight: 700; }
+.profile { width: 92rpx; height: 92rpx; line-height: 92rpx; padding: 0; border-radius: 50%; background: #fff; font-size: 24rpx; }
+.profile::after { border: 0; }
+.shortcuts { display: flex; gap: 18rpx; margin-bottom: 30rpx; }
+.small { font-size: 24rpx; padding: 8rpx 25rpx; line-height: 2; }
+.dish-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22rpx; }
+.dish { overflow: hidden; }
+.dish-image { display: block; width: 100%; height: 270rpx; background: #eee8df; }
+.dish-bottom { min-height: 84rpx; padding: 20rpx; display: flex; align-items: center; justify-content: space-between; gap: 12rpx; }
+.dish-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stepper { display: flex; align-items: center; flex-shrink: 0; }
+.step { width: 54rpx; height: 54rpx; line-height: 50rpx; min-width: 0; padding: 0; border-radius: 50%; font-size: 34rpx; }
+.step::after { border: 0; }
+.plus { background: var(--primary); color: #fff; }
+.minus { background: #f3eee8; color: var(--ink); }
+.quantity { min-width: 48rpx; text-align: center; font-weight: 600; }
+.cart-button { position: relative; }
+.badge { display: inline-flex; margin-left: 12rpx; width: 40rpx; height: 40rpx; border-radius: 50%; background: #fff; color: var(--primary); align-items: center; justify-content: center; font-size: 23rpx; }

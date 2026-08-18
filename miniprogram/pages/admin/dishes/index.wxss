@@ -1,0 +1,7 @@
+.dish { display: flex; align-items: center; gap: 20rpx; padding: 20rpx; margin-bottom: 22rpx; }
+.thumb { width: 132rpx; height: 112rpx; border-radius: 18rpx; background: #eee; }
+.info { flex: 1; min-width: 0; }
+.name { font-size: 31rpx; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.recipe-status { font-size: 23rpx; margin-top: 9rpx; }
+.switch-wrap { display: flex; flex-direction: column; align-items: center; gap: 5rpx; }
+.status { font-size: 22rpx; color: var(--muted); }

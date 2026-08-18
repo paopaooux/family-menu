@@ -1,0 +1,35 @@
+<view class="page">
+  <view class="header">
+    <view>
+      <view class="eyebrow">你好，{{nickname}}</view>
+      <view class="title">今天想吃什么？</view>
+    </view>
+    <button class="profile" bindtap="goProfile">我的</button>
+  </view>
+
+  <view class="shortcuts">
+    <button class="secondary small" bindtap="goOrders">我的点单</button>
+    <button wx:if="{{isAdmin}}" class="secondary small" bindtap="goAdmin">管理后台</button>
+  </view>
+
+  <view wx:if="{{!loading && !dishes.length}}" class="empty">菜单还是空的，请管理员先加几道菜</view>
+  <view class="dish-grid">
+    <view wx:for="{{dishes}}" wx:key="_id" class="dish card">
+      <image class="dish-image" src="{{item.imageFileId}}" mode="aspectFill" />
+      <view class="dish-bottom">
+        <text class="dish-name">{{item.name}}</text>
+        <view class="stepper">
+          <button wx:if="{{item.quantity}}" class="step minus" data-id="{{item._id}}" data-delta="-1" catchtap="changeQuantity">−</button>
+          <text wx:if="{{item.quantity}}" class="quantity">{{item.quantity}}</text>
+          <button class="step plus" data-id="{{item._id}}" data-delta="1" catchtap="changeQuantity">＋</button>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{cartCount}}" class="fixed-action">
+    <button class="primary cart-button" bindtap="goCart">
+      查看点菜清单 <text class="badge">{{cartCount}}</text>
+    </button>
+  </view>
+</view>

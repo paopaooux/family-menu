@@ -1,0 +1,15 @@
+<view class="page">
+  <view wx:if="{{!loading && !orders.length}}" class="empty">还没有提交过点单</view>
+  <view wx:for="{{orders}}" wx:key="_id" class="card order">
+    <view class="order-head">
+      <text class="time">{{item.createdAtText}}</text>
+      <text class="muted">{{item.items.length}} 道菜</text>
+    </view>
+    <view wx:for="{{item.items}}" wx:for-item="dish" wx:key="dishId" class="dish-row">
+      <image class="thumb" src="{{dish.imageFileId}}" mode="aspectFill" />
+      <text class="name">{{dish.name}}</text>
+      <text class="quantity">× {{dish.quantity}}</text>
+    </view>
+    <view wx:if="{{item.remark}}" class="remark">备注：{{item.remark}}</view>
+  </view>
+</view>

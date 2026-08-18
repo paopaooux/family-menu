@@ -1,0 +1,29 @@
+<view class="page">
+  <view wx:if="{{!items.length}}" class="empty">
+    <view>还没有选择菜品</view>
+    <button class="secondary back" bindtap="back">返回菜单</button>
+  </view>
+
+  <block wx:else>
+    <view class="card list">
+      <view wx:for="{{items}}" wx:key="_id" class="row">
+        <image class="thumb" src="{{item.imageFileId}}" mode="aspectFill" />
+        <text class="name">{{item.name}}</text>
+        <view class="stepper">
+          <button class="step" data-id="{{item._id}}" data-delta="-1" bindtap="changeQuantity">−</button>
+          <text class="quantity">{{item.quantity}}</text>
+          <button class="step plus" data-id="{{item._id}}" data-delta="1" bindtap="changeQuantity">＋</button>
+        </view>
+      </view>
+    </view>
+
+    <view class="field remark-field">
+      <text class="label">备注（选填）</text>
+      <textarea class="textarea" maxlength="200" value="{{remark}}" bindinput="onRemarkInput" placeholder="例如：少辣、不要香菜" />
+    </view>
+
+    <view class="fixed-action">
+      <button class="primary" loading="{{submitting}}" disabled="{{submitting}}" bindtap="submit">提交 {{total}} 份菜</button>
+    </view>
+  </block>
+</view>

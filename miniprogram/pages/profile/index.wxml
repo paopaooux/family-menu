@@ -1,0 +1,23 @@
+<view class="page">
+  <view class="intro">
+    <view class="title">先认识一下你</view>
+    <view class="muted">头像和昵称只用于家庭点单记录</view>
+  </view>
+
+  <view wx:if="{{!loading}}" class="card form-card">
+    <view class="avatar-field">
+      <button class="avatar-button" open-type="chooseAvatar" bindchooseavatar="onChooseAvatar">
+        <image wx:if="{{avatarUrl}}" class="avatar" src="{{avatarUrl}}" mode="aspectFill" />
+        <view wx:else class="avatar placeholder">选择头像</view>
+      </button>
+      <view class="muted">点击头像更换</view>
+    </view>
+
+    <view class="field">
+      <text class="label">昵称</text>
+      <input class="input" type="nickname" maxlength="20" value="{{nickname}}" bindinput="onNicknameInput" placeholder="例如：小王、妈妈" />
+    </view>
+
+    <button class="primary save" loading="{{saving}}" disabled="{{saving}}" bindtap="save">保存并开始点菜</button>
+  </view>
+</view>

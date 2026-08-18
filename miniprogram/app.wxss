@@ -1,0 +1,28 @@
+page {
+  --primary: #e56b4a;
+  --primary-dark: #c94e31;
+  --ink: #28231f;
+  --muted: #857b73;
+  --surface: #ffffff;
+  --line: #ebe4da;
+  background: #f7f4ee;
+  color: var(--ink);
+  font-size: 28rpx;
+}
+
+button { margin: 0; }
+
+.page { padding: 28rpx; padding-bottom: 140rpx; }
+.card { background: var(--surface); border-radius: 24rpx; box-shadow: 0 8rpx 28rpx rgba(67, 49, 36, .06); }
+.primary { background: var(--primary); color: #fff; border-radius: 999rpx; font-weight: 600; }
+.primary::after, .secondary::after, .text-button::after { border: 0; }
+.secondary { background: #fff3ed; color: var(--primary-dark); border-radius: 999rpx; }
+.text-button { background: transparent; color: var(--primary-dark); padding: 0; font-size: 26rpx; line-height: 1.5; }
+.muted { color: var(--muted); }
+.empty { text-align: center; color: var(--muted); padding: 140rpx 30rpx; }
+.field { margin-bottom: 28rpx; }
+.label { display: block; font-weight: 600; margin-bottom: 14rpx; }
+.input, .textarea { box-sizing: border-box; width: 100%; background: #fff; border: 2rpx solid var(--line); border-radius: 18rpx; padding: 22rpx; }
+.textarea { min-height: 150rpx; }
+.fixed-action { position: fixed; left: 28rpx; right: 28rpx; bottom: calc(28rpx + env(safe-area-inset-bottom)); z-index: 20; }
+.fixed-action button { box-shadow: 0 12rpx 30rpx rgba(201, 78, 49, .28); }

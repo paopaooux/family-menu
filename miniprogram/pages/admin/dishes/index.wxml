@@ -1,0 +1,18 @@
+<view class="page">
+  <view wx:if="{{!loading && !dishes.length}}" class="empty">还没有菜品，点击下方按钮添加</view>
+  <view wx:for="{{dishes}}" wx:key="_id" class="card dish" data-id="{{item._id}}" bindtap="editDish">
+    <image class="thumb" src="{{item.imageFileId}}" mode="aspectFill" />
+    <view class="info">
+      <view class="name">{{item.name}}</view>
+      <view class="muted recipe-status">{{item.recipeUrl ? '已填写做法链接' : '未填写做法链接'}}</view>
+    </view>
+    <view class="switch-wrap" catchtap="noop">
+      <text class="status">{{item.isActive ? '上架' : '下架'}}</text>
+      <switch color="#e56b4a" checked="{{item.isActive}}" data-id="{{item._id}}" bindchange="toggleDish" />
+    </view>
+  </view>
+
+  <view class="fixed-action">
+    <button class="primary" bindtap="addDish">新增菜品</button>
+  </view>
+</view>

@@ -1,0 +1,15 @@
+.admin-head { display: flex; align-items: center; justify-content: space-between; margin: 12rpx 4rpx 30rpx; }
+.title { font-size: 42rpx; font-weight: 700; margin-bottom: 8rpx; }
+.dishes { font-size: 24rpx; padding: 7rpx 25rpx; line-height: 2; }
+.order { padding: 28rpx; margin-bottom: 24rpx; }
+.person { display: flex; align-items: center; padding-bottom: 22rpx; border-bottom: 2rpx solid var(--line); }
+.avatar { width: 88rpx; height: 88rpx; border-radius: 50%; background: #eee; margin-right: 18rpx; }
+.identity { flex: 1; }
+.nickname { font-size: 31rpx; font-weight: 700; }
+.time { font-size: 24rpx; margin-top: 5rpx; }
+.dish-row { display: flex; gap: 18rpx; align-items: center; padding-top: 22rpx; }
+.thumb { width: 90rpx; height: 90rpx; border-radius: 14rpx; }
+.dish-info { flex: 1; }
+.recipe { display: inline-block; margin-top: 7rpx; }
+.no-recipe { display: block; font-size: 23rpx; margin-top: 7rpx; }
+.remark { margin-top: 22rpx; padding: 18rpx; border-radius: 14rpx; background: #faf5ef; }

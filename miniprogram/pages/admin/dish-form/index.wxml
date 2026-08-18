@@ -1,0 +1,32 @@
+<view class="page">
+  <view class="field">
+    <text class="label">菜品图片</text>
+    <view class="image-picker" bindtap="chooseImage">
+      <image wx:if="{{imageUrl}}" class="preview" src="{{imageUrl}}" mode="aspectFill" />
+      <view wx:else class="placeholder">＋ 上传图片</view>
+    </view>
+  </view>
+
+  <view class="field">
+    <text class="label">菜名</text>
+    <input class="input" maxlength="40" value="{{name}}" bindinput="onNameInput" placeholder="例如：糖醋排骨" />
+  </view>
+
+  <view class="field">
+    <text class="label">做法链接（仅管理员可见）</text>
+    <input class="input" maxlength="1000" value="{{recipeUrl}}" bindinput="onUrlInput" placeholder="https://www.xiaohongshu.com/..." />
+    <button wx:if="{{recipeUrl}}" class="text-button copy" bindtap="copyRecipe">复制当前链接</button>
+  </view>
+
+  <view class="field active-row">
+    <view>
+      <view class="label active-label">上架菜品</view>
+      <view class="muted hint">关闭后普通用户不可见</view>
+    </view>
+    <switch color="#e56b4a" checked="{{isActive}}" bindchange="onActiveChange" />
+  </view>
+
+  <view class="fixed-action">
+    <button class="primary" loading="{{saving}}" disabled="{{saving}}" bindtap="save">保存菜品</button>
+  </view>
+</view>
